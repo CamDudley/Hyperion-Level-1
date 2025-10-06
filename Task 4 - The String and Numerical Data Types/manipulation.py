@@ -1,0 +1,6 @@
+str_manip = input("Please Provide Me With A Sentance")
+print(len(str_manip))
+print(str_manip[-1::])
+print(str_manip.replace(str_manip[-1::],"@"))
+print(str_manip[-3:][::-1])
+print(str_manip[:3]+str_manip[-2:])

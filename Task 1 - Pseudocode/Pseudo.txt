@@ -1,0 +1,77 @@
+TASK 1 PSEUDOCODE
+
+Scenario 1: An algorithm that asks a user to enter a positive number repeatedly until
+the user enters a zero value, then determines and outputs the largest of
+the numbers that were entered.
+
+request positive input of integer from user
+store all input in variable called “answer” for later output
+request input until they integer is equal to 0
+when input integer is equal to 0
+	print highest positive integer that has been stored
+
+Scenario 2: An algorithm that requests a user to input their name and then stores
+their name in a variable called first_name. Subsequently, the algorithm
+should print out first_name along with the phrase “Hello, World”.
+
+request input from user
+store input in variable called “first_name”
+Print input stored in “first_name”
+and Print “Hello, World”	
+
+Scenario 3: An algorithm that reads an arbitrary number of integers and then returns
+their arithmetic average. (I struggled understanding how to tell the algorithm to end requesting for integers and actually do the calculation so I googled it)
+
+Set counter to 0
+Set total sum to 0
+Repeat
+request input from user
+Store only integers in variable called “number”
+	If input is valid integer increase counter by 1
+If input = "done” and counter >0
+	Add input stored in “number" to total sum
+	Calculate total sum/counter
+	Print the calculation
+else 
+	Print “Request Valid Integer”
+End Repeat
+
+Scenario 4: An algorithm that reads a grocery list and prints out the products (in
+alphabetical order) that are still left to buy.
+
+Request input from user
+Store input in variable called “Grocery list”
+Request second input from user
+Store second input in variable called “bought”
+Store inputs in "grocery list” and “bought” in alphabetical order
+If items match on both variables
+	remove from variable called grocery list
+else
+	print all remaining items on variable called “grocery list” in alphabetical order
+
+Scenario 5:
+
+BEGIN
+Read integers X and Y
+Store X in variable called “X”
+Store Y in variable called “Y”
+Calculate X plus Y
+Store answer in variable called “S”
+Calculate S divided by 2
+Store Answer in variable called “A”
+Calculate X multiplied by Y
+Store Answer in variable called “P”
+Print S, A, P
+END
+
+
+
+
+	
+	
+
+
+
+
+
+

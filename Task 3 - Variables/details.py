@@ -1,0 +1,5 @@
+name=input("What is your name?")
+age=input("How old are you?")
+house_num=input("What house number do you live in?")
+street_name=input("What is the Name of the Street you live on?")
+print(f"Their name is {name} and they are {age} years old, they live on {street_name} street at house number {house_num}")
